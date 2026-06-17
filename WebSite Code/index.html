@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TPCU 商品展示網站 生成式AI期末作業 - 41402225陳騏閎</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">TPCU BuyBuyBuy</div>
+            <ul class="nav-links">
+                <li><a href="#home">首頁</a></li>
+                <li><a href="#details">商品詳情</a></li>
+                <li><a href="#contact">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=800&q=80" alt="AI 智能未來眼鏡">
+            </div>
+            <div class="hero-text">
+                <span class="badge">2026 全新科技</span>
+                <h1>VisionX 智能未來眼鏡</h1>
+                <p class="tagline">讓未來，近在眼前。結合生成式 AI 與即時 AR 擴增實境，重新定義你的日常視野。</p>
+                <div class="price-box">
+                    <span class="price-label">限定特價</span>
+                    <span class="price-amount">NT$ 12,800</span>
+                </div>
+                <a href="#contact" class="btn-primary">立即預購</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="details" class="details-section">
+        <div class="container">
+            <h2 class="section-title">商品詳細資訊</h2>
+            
+            <div class="details-grid">
+                <div class="features-box">
+                    <h3>核心特色功能</h3>
+                    <ul class="feature-list">
+                        <li><strong>AI 即時翻譯：</strong>即時辨識視線中的外國文字，並直接在鏡片上顯示翻譯。</li>
+                        <li><strong>AR 導航系統：</strong>3D 虛擬箭頭指引道路，步行、開車不再迷路。</li>
+                        <li><strong>極致輕量化：</strong>全機僅 45g，專為全天候舒適配戴設計。</li>
+                        <li><strong>超長續航力：</strong>單次充電可連續使用 12 小時，支援無線快充。</li>
+                    </ul>
+                </div>
+
+                <div class="specs-box">
+                    <h3>規格參數</h3>
+                    <table class="specs-table">
+                        <tr>
+                            <th>產品名稱</th>
+                            <td>VisionX 智能未來眼鏡</td>
+                        </tr>
+                        <tr>
+                            <th>作業系統</th>
+                            <td>VisionOS v2.0</td>
+                        </tr>
+                        <tr>
+                            <th>鏡片材質</th>
+                            <td>防藍光抗刮防爆鏡片</td>
+                        </tr>
+                        <tr>
+                            <th>連線方式</th>
+                            <td>藍牙 5.3 / Wi-Fi 6E</td>
+                        </tr>
+                        <tr>
+                            <th>建議售價</th>
+                            <td><del>NT$ 18,000</del> <span class="highlight-price">NT$ 12,800</span></td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="form-container">
+            <h2 class="section-title">聯絡我們 / 預購諮詢</h2>
+            <p class="form-subtitle">對商品有任何疑問或想搶先預購嗎？請填寫下表，我們將有專人與您聯繫！</p>
+            
+            <form id="productContactForm">
+                <div class="form-group">
+                    <label for="userName">姓名</label>
+                    <input type="text" id="userName" name="userName" placeholder="請輸入您的真實姓名" required>
+                </div>
+                <div class="form-group">
+                    <label for="userEmail">電子郵件</label>
+                    <input type="email" id="userEmail" name="userEmail" placeholder="example@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="userMessage">意見留言 / 預購需求</label>
+                    <textarea id="userMessage" name="userMessage" rows="5" placeholder="請輸入您想詢問的問題或預購數量..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-submit">送出表單</button>
+            </form>
+            <div id="formFeedback" class="form-feedback hidden"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; TPCU 電通一善41402225 陳騏閎. 版權所有.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
